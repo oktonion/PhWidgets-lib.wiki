@@ -9,4 +9,4 @@ You need QNX 6.5.x with qcc (qnx wrapper around GCC) or QNX SDK to build this li
 
 # Useful links
 - [README](https://github.com/oktonion/PhWidgets-lib/blob/master/README.md)
-- [Documentation](https://oktonion.github.io/PhWidgets-lib/html/index.html)
+- [API Documentation](https://oktonion.github.io/PhWidgets-lib/html/index.html)
