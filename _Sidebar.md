@@ -4,3 +4,4 @@
   * [Widgets](https://github.com/oktonion/PhWidgets-lib/wiki/Widgets)
 * Architecture
   * [Overview](https://github.com/oktonion/PhWidgets-lib/wiki/Architecture-overview)
+  * [Widget properties](https://github.com/oktonion/PhWidgets-lib/wiki/Widget-properties)
